@@ -83,6 +83,10 @@
 
 夸克：https://pan.quark.cn/s/b284d2a276b2
 
+#### 《国际足球经理27（International Football Manager 27）》最新 中文版
+
+夸克：https://pan.quark.cn/s/3ae90d7ccdfc
+
 #### 《她的树 迷梦拼图（HER TREES PUZZLE DREAM）》最新 中文版
 
 夸克：https://pan.quark.cn/s/a69a8f025825
