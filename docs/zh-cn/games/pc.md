@@ -4222,9 +4222,9 @@
 
 夸克:<https://pan.quark.cn/s/bc73271dddfb>
 
-#### 《虐杀原形1》 全DLC win10可玩
+#### 《虐杀原形（Prototype）》最新 汉化版
 
-夸克:<https://pan.quark.cn/s/7e07bb3a657a>
+夸克：https://pan.quark.cn/s/52b5283865a5
 
 #### 《黑暗时代：背水一战》v0.12.2 中文版
 
